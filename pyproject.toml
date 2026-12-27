@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hybrid-rag-eval"
+version = "0.1.0"
+description = "Zero-dependency pure-Python library and CLI for BM25, dense cosine, Reciprocal Rank Fusion (RRF), and MRR / Recall@k / nDCG@k retrieval evaluation."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "deluspeter" }]
+keywords = ["rag", "bm25", "retrieval", "rrf", "llm"]
+
+[project.scripts]
+hybrid-rag-eval = "hybrid_rag_eval.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

@@ -1,0 +1,109 @@
+{
+  "k": 3,
+  "rrf_k": 60,
+  "documents": [
+    {
+      "id": "d1",
+      "text": "Long-context attention keeps earlier tokens available to later queries.",
+      "embedding": [
+        0.82,
+        0.11,
+        0.2,
+        0.05
+      ]
+    },
+    {
+      "id": "d2",
+      "text": "A retrieval index stores passages and returns the closest matches.",
+      "embedding": [
+        0.2,
+        0.86,
+        0.15,
+        0.1
+      ]
+    },
+    {
+      "id": "d3",
+      "text": "Agent memory writes notes and reads them back on the next turn.",
+      "embedding": [
+        0.35,
+        0.4,
+        0.78,
+        0.08
+      ]
+    },
+    {
+      "id": "d4",
+      "text": "Byte pair encoding merges frequent byte sequences into tokens.",
+      "embedding": [
+        0.05,
+        0.08,
+        0.1,
+        0.95
+      ]
+    },
+    {
+      "id": "d5",
+      "text": "Hybrid search fuses lexical BM25 scores with dense embedding ranks.",
+      "embedding": [
+        0.25,
+        0.8,
+        0.22,
+        0.12
+      ]
+    },
+    {
+      "id": "d6",
+      "text": "Sliding window attention limits how many past keys stay in the cache.",
+      "embedding": [
+        0.76,
+        0.18,
+        0.16,
+        0.07
+      ]
+    }
+  ],
+  "queries": [
+    {
+      "id": "q1",
+      "text": "retrieval passages hybrid search",
+      "embedding": [
+        0.22,
+        0.84,
+        0.18,
+        0.1
+      ],
+      "relevant": [
+        "d2",
+        "d5"
+      ]
+    },
+    {
+      "id": "q2",
+      "text": "agent memory notes",
+      "embedding": [
+        0.3,
+        0.36,
+        0.8,
+        0.06
+      ],
+      "relevant": [
+        "d3"
+      ]
+    },
+    {
+      "id": "q3",
+      "text": "long context attention window",
+      "embedding": [
+        0.8,
+        0.14,
+        0.18,
+        0.06
+      ],
+      "relevant": [
+        "d1",
+        "d6"
+      ]
+    }
+  ]
+}
